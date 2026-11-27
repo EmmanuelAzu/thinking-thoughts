@@ -69,6 +69,11 @@ export default function Comments({ slug }) {
         &gt; comments <span className="mute">[{items ? items.length : '…'}]</span>
       </p>
 
+      <p className="discuss">
+        These are my own reflections, and interpretations may vary. Read it differently? Share your perspective below. Respectful
+        discussion is welcome.
+      </p>
+
       {items && items.length === 0 && <p className="mute mono small">no comments yet — be the first to respond.</p>}
 
       <ul className="comment-list">

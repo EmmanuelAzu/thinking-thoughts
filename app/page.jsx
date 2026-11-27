@@ -30,6 +30,21 @@ export default async function Home() {
         </a>
       </section>
 
+      <section className="wrap intro">
+        <p className="mono label">&gt; cat ./about.txt</p>
+        <div className="intro-body">
+          <p>
+            <strong>Thinking Thoughts</strong> is where I collect my own ideas and interpretations of the Bible, and open them up for
+            discussion.
+          </p>
+          <p>
+            These are personal reflections, not final answers. Interpretations may vary, and that is part of the point. If you read a
+            passage differently, say so in the comments. I am willing to engage, and to see it from your side.
+          </p>
+          <p className="intro-sig">Emmanuel A.</p>
+        </div>
+      </section>
+
       <section className="wrap index" id="thoughts">
         <p className="mono label">
           &gt; ls ./thoughts <span className="mute">— {posts.length} {posts.length === 1 ? 'entry' : 'entries'}</span>

@@ -77,8 +77,16 @@ img { max-width: 100%; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
 @keyframes bob { 50% { transform: translate(-50%, 6px); } }
 
+/* intro */
+.intro { padding-top: 64px; }
+.intro-body { max-width: 640px; border-left: 2px solid var(--ink); padding: 4px 0 4px 24px; }
+.intro-body p { margin: 0 0 0.9em; font-size: 19px; }
+.intro-sig { font-style: italic; color: var(--mute); margin: 0 !important; }
+.intro-sig::before { content: '— '; }
+
 /* index */
-.index { padding-top: 64px; padding-bottom: 96px; }
+.index { padding-top: 56px; padding-bottom: 96px; }
+.discuss { font-style: italic; color: #444; font-size: 17px; margin: 0 0 22px; }
 .post-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .post-row {
   display: grid; grid-template-columns: 56px 1fr 32px; gap: 16px; align-items: start;
