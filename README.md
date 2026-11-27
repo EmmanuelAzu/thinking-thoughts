@@ -4,6 +4,8 @@ A minimalist black-and-white blog with a "matrix" feel, built for posting though
 
 **Live:** https://thinking-thoughts-xi.vercel.app · **Studio:** `/admin`
 
+Pushing to `main` deploys automatically via Vercel.
+
 ## What it does
 - **Readers:** read posts, like them (one per browser), comment, and share (WhatsApp, X, Facebook, LinkedIn, copy link, native share on phones). Each post gets its own share image.
 - **You (the writer):** go to `/admin`, log in, and drop a `.docx`, `.md` or `.txt` file (or paste text). It is turned into a structured post with section headings, black scripture blocks, a pull-quote, reading chips linked to Bible Gateway, reflection questions and a prayer panel. You can check the preview, edit it, and publish. You can also edit or delete posts and delete comments.
