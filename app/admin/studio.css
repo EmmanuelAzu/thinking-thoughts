@@ -1,0 +1,7 @@
+.editable { cursor: text; outline: 1px dashed transparent; outline-offset: 4px; transition: outline-color 0.15s, background 0.15s; }
+.editable:hover { outline-color: #b9b9b4; }
+.post-body .sec:first-child > p.editable:first-of-type::first-letter { float: none; font-size: inherit; line-height: inherit; padding: 0; font-weight: inherit; }
+.editable:focus { outline: 1px solid var(--ink); background: #fffef4; color: var(--ink); white-space: pre-wrap; }
+.verse .editable:focus, .prayer .editable:focus { background: #111; color: #fff; outline-color: #fff; }
+.preview .label .mute { font-size: 12px; }
+.sec-h .editable .mute, .post-sub .mute { font-family: var(--mono); font-size: 13px; font-style: normal; }
